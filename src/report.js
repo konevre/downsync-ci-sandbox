@@ -6,6 +6,7 @@ function buildReport(rows) {
   return {
     total,
     streaming: isEnabled('PIXEL_STREAMING'),
+    modeledScope: isEnabled('MODELED_SCOPE'),
     cacheRevision: REPORT_CACHE.revision,
   };
 }
