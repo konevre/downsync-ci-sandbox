@@ -1,7 +1,7 @@
 const REPORT_CACHE = {
   name: 'report',
-  revision: 3,
-  flags: ['PIXEL_STREAMING'],
+  revision: 4,
+  flags: ['PIXEL_STREAMING', 'MODELED_SCOPE'],
 };
 
 module.exports = { REPORT_CACHE };
