@@ -1,6 +1,6 @@
 const REPORT_CACHE = {
   name: 'report',
-  revision: 1,
+  revision: 3,
   flags: ['PIXEL_STREAMING'],
 };
 
